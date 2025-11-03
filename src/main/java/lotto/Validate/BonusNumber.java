@@ -11,10 +11,6 @@ public class BonusNumber {
         if (input.isEmpty()) {
             throw new IllegalArgumentException("[ERROR] 보너스 번호는 비어있을 수 없습니다.");
         }
-        
-        if (input.length() != 1) {
-            throw new IllegalArgumentException("[ERROR] 보너스 번호는 1개여야 합니다.");
-        }
 
         int value = Integer.parseInt(input);
         if (value < 1 || value > 45) {
